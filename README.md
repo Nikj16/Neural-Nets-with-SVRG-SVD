@@ -219,20 +219,6 @@ Training logs and model checkpoints saved in `results/` directory.
 - Distributed training with variance reduction
 - Application to other domains (NLP, RL)
 
-## 📝 Citation
-
-If you use this code for research, please cite:
-
-```bibtex
-@mastersthesis{jaiyam2024svrg,
-  title={Variance-Reduced Optimization for Deep Neural Networks},
-  author={Jaiyam, Nikhil},
-  year={2024},
-  school={[Your University]},
-  type={Master's Thesis}
-}
-```
-
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details
@@ -240,13 +226,13 @@ MIT License - see [LICENSE](LICENSE) for details
 ## 👤 Author
 
 **Nikhil Jaiyam**
-- GitHub: [@nikhiljaiyam](https://github.com/nikhiljaiyam)
-- LinkedIn: [linkedin.com/in/nikhiljaiyam](https://linkedin.com/in/nikhiljaiyam)
-- Email: nikhil.jaiyam@example.com
+- GitHub: [@nikhiljaiyam](https://github.com/Nikj16)
+- LinkedIn: [linkedin.com/in/nikhiljaiyam](https://linkedin.com/in/nikhil.jaiyam)
+- Email: nikhil.jaiyam@mail.mcgill.ca
 
 ## 🙏 Acknowledgments
 
-- Research conducted during Master's program at [University Name]
+- Research conducted during Master's program at McGill University
 - Based on "Accelerating Stochastic Gradient Descent using Predictive Variance Reduction" (Johnson & Zhang, 2013)
 - CIFAR-10 dataset provided by Canadian Institute For Advanced Research
 
@@ -254,4 +240,4 @@ MIT License - see [LICENSE](LICENSE) for details
 
 **⭐ Star this repo if you find it useful!**
 
-*Last updated: [Current Date]*
+*Last updated: [31-1-2026]*
