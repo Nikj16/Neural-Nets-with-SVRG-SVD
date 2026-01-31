@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Data
+cifar-10-batches-py/
+*.pkl
+*.h5
+*.hdf5
+
+# Results
+results/logs/*.txt
+results/models/*.h5
+!results/plots/.gitkeep
+!results/logs/.gitkeep
+!results/models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Training outputs - specific files
+*.txt
+!requirements.txt
+
+# Legacy folder
+legacy/
